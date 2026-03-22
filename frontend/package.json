@@ -1,0 +1,23 @@
+{
+  "name": "student-journal-frontend",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "start": "npm run build && npx serve -s dist -l $PORT",
+    "sync-kb": "cp -r ../knowledge-base/*.md public/knowledge-base/"
+  },
+  "dependencies": {
+    "@fortawesome/fontawesome-free": "^7.2.0",
+    "@vitejs/plugin-vue": "^4.4.0",
+    "axios": "^1.6.0",
+    "serve": "^14.2.0",
+    "vite": "^4.4.0",
+    "vue": "^3.3.0",
+    "vue-i18n": "^9.8.0",
+    "vue-router": "^4.6.4"
+  }
+}

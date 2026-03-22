@@ -1,0 +1,40 @@
+# IDE files
+*.iml
+*.iws
+*.ipr
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Build directories
+dist/
+build/
+out/
+
+# Logs
+logs
+*.log
+
+# Obsidian
+# Ignore only repo-root knowledge-base cache (backend knowledge-base files must be tracked for Railway Docker builds).
+/knowledge-base/
+
+# Root-level duplicates
+/vite.config.js
+/package-lock.json
